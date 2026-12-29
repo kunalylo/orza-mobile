@@ -981,3 +981,10 @@ batch 1" log entry); 3 is still open.
   organization Play account (D-U-N-S for the legal entity) + app transfer (Play Help "transfer apps to an organization account");
   org accounts also skip the 12-tester/14-day closed test. Same D-U-N-S → Apple Organization enrollment (App Review 5.1.1(ix) risk).
   Asked the user: is YLO a registered business (Pvt Ltd/LLP/proprietorship), existing D-U-N-S?
+- 2026-12-29: D-U-N-S for the organization accounts: the business "Your Local Online" is a PARTNERSHIP (GST certificate), so both
+  a Google Play and an Apple organization account are possible. Play: convert the existing "YLO" account (no transfer): verify the
+  org website, Change account type, payments profile with the D-U-N-S; name + address must match the D&B record. NOT submitted yet:
+  Apple's lookup (developer.apple.com/enroll/duns-lookup) needs the user's Apple sign-in, dnb.co.in blocks automated browsers,
+  Claude in Chrome was disconnected. OPEN: (1) the Udyam certificate and the GST certificate show different building names → use
+  the GST address and correct Udyam; (2) the user is not one of the listed partners → a partner has to authorise them; (3) the firm
+  paper is the APPLICATION for registration, not the Registrar's certificate. No D-U-N-S number exists or was requested yet.
