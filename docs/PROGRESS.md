@@ -987,4 +987,4 @@ batch 1" log entry); 3 is still open.
   Apple's lookup (developer.apple.com/enroll/duns-lookup) needs the user's Apple sign-in, dnb.co.in blocks automated browsers,
   Claude in Chrome was disconnected. OPEN: (1) the Udyam certificate and the GST certificate show different building names → use
   the GST address and correct Udyam; (2) the user is not one of the listed partners → a partner has to authorise them; (3) the firm
-  paper is the APPLICATION for registration, not the Registrar's certificate. No D-U-N-S number exists or was requested yet.
+  paper is the APPLICATION for registration, not the Registrar's certificate. Whether a D-U-N-S number already exists is UNKNOWN (the lookup was not possible yet); none was requested by us.
