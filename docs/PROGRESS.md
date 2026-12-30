@@ -988,3 +988,9 @@ batch 1" log entry); 3 is still open.
   Claude in Chrome was disconnected. OPEN: (1) the Udyam certificate and the GST certificate show different building names → use
   the GST address and correct Udyam; (2) the user is not one of the listed partners → a partner has to authorise them; (3) the firm
   paper is the APPLICATION for registration, not the Registrar's certificate. Whether a D-U-N-S number already exists is UNKNOWN (the lookup was not possible yet); none was requested by us.
+- 2026-12-30: D-U-N-S: the user confirmed the GST address is the right one, a partner approved the request, and that partner is the
+  contact (contact details are in the chat, not here). Apple's lookup form (developer.apple.com/enroll/duns-lookup, built-in browser) is
+  FILLED; the user has to type the picture code and press Continue. Street line as entered (64-character limit, so no commas):
+  "Floor 4 Plot 56 Rohini Building P&T Colony Circular Road Lalpur", Ranchi, Jharkhand, 834001. NEXT: read the lookup result; if not
+  listed, fill the free request to D&B and show it to the user before sending. The later Google payments profile must match the D&B
+  record's name and address.
