@@ -994,3 +994,17 @@ batch 1" log entry); 3 is still open.
   "Floor 4 Plot 56 Rohini Building P&T Colony Circular Road Lalpur", Ranchi, Jharkhand, 834001. NEXT: read the lookup result; if not
   listed, fill the free request to D&B and show it to the user before sending. The later Google payments profile must match the D&B
   record's name and address.
+- 2026-12-30: D-U-N-S FOUND. Apple's lookup shows the business is ALREADY listed with D&B, so no request was needed. Record as shown:
+  YOUR LOCAL ONLINE, "PLOT NO - 56, ROHINI BUILDING, P & T COLONY, 4, CIRCULAR ROAD", Ranchi 834001. Record confirmed; Apple says the
+  number was sent to the contact email given. The number itself has not been seen by Claude yet (Gmail connector needs re-auth).
+  Google's rules, read on its help pages today (answers 16260648, 13205715, 15633622, 13634888):
+  * personal → organization: account fully verified → save website + "Send verification request" → "Change account type" → NEW
+    organization payments profile with the D-U-N-S (name + address exactly as in D&B) → documents if asked → link → Confirm and Save →
+    wait at least 72 h before submitting. One-way; covers the whole account (FatafatDecor too).
+  * website: must be registered in Search Console; auto-approved if that is the same Google account as Play Console.
+  * India documents: GST certificate is on the accepted list (use it, NOT the Udyam one: different building name) + colour photo ID of
+    an authorised representative (a partner). The firm's registration certificate is not needed if the GST one is used.
+  * shown publicly on Google Play afterwards: legal name, address, developer email and phone.
+  BLOCKER: yourlocalonline.in is only a hosting "coming soon" page and its HTTPS certificate is the host's expired self-signed one.
+  Mail for the domain runs on Google (SPF), so never touch the MX/SPF records when fixing the site.
+  NEXT: number from the email → business page + Search Console → convert (user does ID upload, codes and the final confirm).
