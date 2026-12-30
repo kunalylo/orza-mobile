@@ -1008,3 +1008,5 @@ batch 1" log entry); 3 is still open.
   BLOCKER: yourlocalonline.in is only a hosting "coming soon" page and its HTTPS certificate is the host's expired self-signed one.
   Mail for the domain runs on Google (SPF), so never touch the MX/SPF records when fixing the site.
   NEXT: number from the email → business page + Search Console → convert (user does ID upload, codes and the final confirm).
+  NOTE (same day): the user says they have no such number. Apple's page is the only evidence so far; treat it as unconfirmed until the
+  number is read from the email. If no email arrives: run the lookup again, then ask D&B support.
