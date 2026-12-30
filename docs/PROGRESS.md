@@ -1010,3 +1010,8 @@ batch 1" log entry); 3 is still open.
   NEXT: number from the email → business page + Search Console → convert (user does ID upload, codes and the final confirm).
   NOTE (same day): the user says they have no such number. Apple's page is the only evidence so far; treat it as unconfirmed until the
   number is read from the email. If no email arrives: run the lookup again, then ask D&B support.
+- 2026-12-30: Business website = https://ylo.co.in (user). Live, valid HTTPS, Hostinger DNS/hosting → USE THIS for Google's website check;
+  the "coming soon" yourlocalonline.in no longer matters. Google's page only asks for Search Console ownership; the points below are our
+  own recommendation (avoid doubts in the manual review): (a) "Your Local Online" is written nowhere, only "YLO"; (b) About.html shows, as a PICTURE,
+  a Jamshedpur office address, not the GST/D&B one; (c) the footer's Terms (/Websiteterms.html) and Privacy (/Privacypolicy.html)
+  links are 404. Needs: someone with Hostinger access. Search Console must use the same Google account as Play Console (auto-approval).
